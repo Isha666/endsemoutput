@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Search books by auhor</title>
+
+        <style>
+            body{
+                background-color: rgb(194, 99, 202);
+                text-align: center;
+            }
+        </style>
+        <script>
+            function issue(){
+                let book=document.getElementById("book").value;
+                let regno=localStorage.getItem("regno");
+                if(book=="b1"){
+                    localStorage.setItem("Transaction","Issues Book<br><br>Book name: Lightning Thief"+"<br><br> Register number:"+regno);
+                    localStorage.setItem("BooksIssues",5);
+                    alert("Book issued");
+                    window.location="confirmation.html";
+                }
+            }
+            
+
+        </script>
+    </head>
+    <body>
+        <h1>SEARCH BOOKS BY TITLE</h1>
+        <br><br>
+         Author name
+        <input type="text" id="author">
+        <table>
+            <tr>
+                
+                <th>book</th>
+                <th>availability</th>
+            
+            </tr>
+            <tr>
+                <td>Lightning Thief</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>Sea of Monsters</td>
+                <td>no</td>
+
+            </tr>
+        </table>
+        <br><br>
+        Choose book
+        <select id="book">
+            <option value="b1">Lightning Thief</option>
+            <option value="b2">Sea of monsters</option>
+        </select>
+        <button onclick="issue()">issue</button>
+        
+
+
+    </body>
+</html>

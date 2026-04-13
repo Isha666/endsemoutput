@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Search books</title>
+    
+    <style>
+        body{
+            background-color: aliceblue;
+            text-align: center;
+        }
+    </style>
+    <script>
+        function navigate(){
+            let type=document.getElementById("type").value;
+            if(type=="author"){
+                window.location="author.html";
+            }
+        }
+
+    </script>
+    </head>
+    <body>
+        <h1>Search Books</h1>
+        <select id="type">
+            <option value="title">Title</option>
+            <option value="author">Author</option>
+            <option value="category">category</option>
+        </select>
+        <br>
+        Author name
+        <input type="text" id="author">
+        <table>
+            <tr>
+                
+                <th>book</th>
+                <th>availability</th>
+            
+            </tr>
+            <tr>
+                <td>Lightning Thief</td>
+                <td>Yes</td>
+            </tr>
+            <tr>
+                <td>Sea of Monsters</td>
+                <td>Yes</td>
+
+            </tr>
+        </table>
+        <button onclick="navigate()">Issue book</button>
+        
+
+    </body>
+
+</html>

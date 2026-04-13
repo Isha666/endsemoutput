@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Book portal</title>
+    
+    <style>
+        body{
+            background-color: darkviolet;
+            text-align: center;
+        }
+    </style>
+    <script>
+        function details(){
+            name=localStorage.getItem("name");
+            document.getElementById("names").innerHTML="WELCOME";
+        }
+        function search(){
+            window.location="search.html";
+        }
+        function issue(){
+            window.location="issue.html";
+        }
+        function return(){
+            window.location="returnbook.html";
+        }
+
+    </script>
+    </head>
+    <body onload="details()">
+        <h1>BOOK PORTAL</h1>
+        <br><br>
+        <p id="names"></p>
+
+        <br><br>
+        <button onclick="search()">Search books</button>
+        <br><br>
+        <button onclick="issue()">Issue Books</button>
+        <br><br>
+        <button onclick="returnbook()">Return books</button>
+
+    </body>
+</html>

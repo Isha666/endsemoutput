@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Potal</title>
+    </head>
+    <style>
+        body{
+            background-color: cornflowerblue;
+            text-align: center;
+        }
+    </style>
+    <script>
+        function login(){
+            let regno=document.getElementById("regno").value;
+            let pwd=document.getElementById("password").value;
+            let name=document.getElementById("name").value;
+            count=2
+            if(regno=="1234" && pwd=="abc" || regno=="2345" && pwd=="xyz"){
+                localStorage.setItem("name",name);
+                localStorage.setItem("regno",regno);
+                localStorage.setItem("pwd",pwd);
+                alert("Login Succssful");
+                
+                window.location="bookportal.html"
+            }
+            else{
+                if((3-count)>0){
+                alert("Incorrect credentials,You have "+(3-count).toString()+" trials left");
+                
+                return;
+            }
+                else{
+                    alert("System locked");
+                    window.location="index.html";
+                }
+
+            }
+        }
+        
+    </script>
+    </head>
+    <body>
+        <h1>Student Portal</h1>
+        <br><br>
+        <label>Name</label>
+        <input type="text" id="name">
+        <br><br>
+        <label>Register Number</label>
+        <input type="text" id="regno">
+        <br><br>
+        <label>Password</label>
+        <input type="password" id="password">
+        <br><br>
+        <label>DOB</label>
+        <input type="date" id="date">
+        <br><br>
+        <button onclick="login(3)">login</button>
+
+    </body>
+</html>

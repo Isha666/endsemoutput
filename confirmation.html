@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Confirmation</title></head>
+    <style>
+        body{
+            background-color:darkorange;
+            text-align: center;
+        }
+    </style>
+    <script>
+        function display(){
+            trans=localStorage.getItem("Transaction");
+            document.getElementById("issue").innerHTML=trans;
+        }
+    </script>
+    </head>
+    <body onload="display()">
+        <h1>ISSUED BOOK</h1>
+        <br><br>
+        <p id="issue"></p>
+    </body>
+</html>
